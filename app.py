@@ -6,7 +6,7 @@ model=joblib.load("KNN_HEART_model.pkl")
 scaler= joblib.load("scale.PKL")
 expected_columns = joblib.load("coulmns.pkl")
 
-st.title("HEART STROKE PREDICTION BY SHANU")
+st.title("HEART DISEASE PREDICTION BY SHANU")
 st.markdown("Provide the following detail")
 
 age= st.slider("Age",18,100,40)
